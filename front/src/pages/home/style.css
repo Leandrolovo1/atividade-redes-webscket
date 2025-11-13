@@ -1,0 +1,190 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    background-color: #0d0d0d;
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.tela {
+    display: flex;
+    flex-direction: column; 
+    width: 100vw;
+    height: 100vh;
+    background-color: #0d0d0d;
+    gap: 10px;
+    padding: 10px;
+}
+
+.painel {
+    display: flex;
+    flex-direction: row;  
+    justify-content: center;
+    align-items: center;
+    background-color: #111;
+    border-bottom: 4px solid #2eff7b;
+    border-radius: 10px;
+    padding: 10px;
+    gap: 12px;
+    box-shadow: 0 0 15px rgba(60, 255, 0, 0.15);
+    width: 100%;
+    height: 70px;
+}
+
+.conversa {
+    flex: none;
+    min-width: 100px;
+    height: 40px;
+    background-color: #1f1f1f;
+    border-radius: 12px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-weight: 500;
+    text-align: center;
+}
+
+.conversa:hover {
+    background-color: #2a2a2a;
+}
+
+.conversa.ativa {
+    background-color: #4dff2e;
+    color: #fff;
+    box-shadow: 0 0 10px rgba(0, 255, 68, 0.3);
+}
+
+
+.sair {
+    margin-left: auto;
+    background-color: #2eff2e;
+    padding: 8px 18px;
+}
+
+.sair:hover {
+    background-color: #811;
+}
+
+
+.chat {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    background-color: #1b1b1b;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: inset 0 0 10px rgba(60, 255, 0, 0.1);
+}
+
+
+.mensagens-container {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column-reverse;
+    padding-right: 8px;
+}
+
+.mensagens-container::-webkit-scrollbar {
+    width: 6px;
+}
+
+.mensagens-container::-webkit-scrollbar-thumb {
+    background-color: #444;
+    border-radius: 4px;
+}
+
+li {
+    background-color: #2a2a2a;
+    color: #fff;
+    border-radius: 8px 8px 8px 0;
+    padding: 8px 10px;
+    font-size: 15px;
+    margin: 6px 0;
+    width: fit-content;
+    max-width: 65%;
+    word-wrap: break-word;
+    box-shadow: 0 0 5px rgba(0, 255, 21, 0.2);
+}
+
+.msg-propria {
+    background-color: #2eff54;
+    margin-left: auto;
+    border-radius: 8px 8px 0 8px;
+    color: #fff;
+}
+
+.username {
+    font-weight: bold;
+    font-size: 13px;
+    color: #99ff80;
+    margin-bottom: 4px;
+}
+
+
+.input-painel {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-top: 10px;
+}
+
+.input {
+    flex: 1;
+    height: 42px;
+    background-color: #121212;
+    border: 2px solid #2a2a2a;
+    border-radius: 8px;
+    padding: 0 15px;
+    color: #fff;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.input:focus {
+    border-color: #2eff2e;
+    box-shadow: 0 0 8px rgba(255, 0, 0, 0.3);
+    outline: none;
+}
+
+
+.button {
+    background-color: #2eff2e;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.button:hover {
+    background-color: #2eff2e;
+    transform: scale(1.05);
+}
+
+.aviso-card {
+    flex: 1;
+    background-color: #111;
+    color: #ccc;
+    font-size: 18px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
