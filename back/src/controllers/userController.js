@@ -6,7 +6,7 @@ class UserController {
 
       return res.status(200).json({
         message: 'Login executado com sucesso',
-        user: { name }
+        user: {name}
       });
     } catch (error) {
       console.error('Erro no login:', error);
